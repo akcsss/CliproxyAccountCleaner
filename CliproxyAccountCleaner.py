@@ -1259,7 +1259,7 @@ class EnhancedUI(_TK_BASE):
         self.status_label.grid(row=0, column=0, sticky="ew")
         self.footer_brand_label = tk.Label(
             status_frame,
-            text="HsMirageAI小站:ai.hsnb.fun",
+            text="HsMirageAI小站:mirageai.vip",
             anchor="e",
             justify="right",
             bg="#e2e8f0",

@@ -1712,7 +1712,7 @@ tbody td{border-bottom:1px solid #f8ddeb;padding:7px 6px;overflow:hidden;text-ov
 </div>
 <div class="note" id="actionLine">就绪</div></div>
 <div class="table-wrap"><div class="scroll"><table><thead><tr><th style="width:42px">#</th><th style="width:310px">账号 / 邮箱</th><th style="width:120px">状态</th><th>额度详情</th><th style="width:290px">错误信息</th></tr></thead><tbody id="rowsBody"></tbody></table></div></div>
-<div class="statusbar"><div id="footLeft">显示 0 / 0 个账号</div><div>HsMirageAI小站:ai.hsnb.fun</div></div></div>
+<div class="statusbar"><div id="footLeft">显示 0 / 0 个账号</div><div>HsMirageAI小站:mirageai.vip</div></div></div>
 <div class="modal-mask" id="helpMask"><div class="modal"><h3>使用说明</h3><pre>1. 填写 base_url 和 token，然后点击"刷新账号列表"。
 2. 双击表格行可勾选/取消；也可以用全选按钮。
 3. 检测类按钮支持 401、额度、联合检测；额度详情优先展示周额度，5小时和判定来源作为辅助信息。
